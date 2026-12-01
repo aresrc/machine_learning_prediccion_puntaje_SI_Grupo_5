@@ -7,3 +7,5 @@
 !resultados/pliegues.csv
 .venv/
 __pycache__/
+!colab/puntajes_2026.csv
+!colab/socioeconomico_2026.csv

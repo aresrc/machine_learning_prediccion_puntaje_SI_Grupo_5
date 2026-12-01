@@ -1,3 +1,15 @@
+# Descargar y ejecutar en Google Colab
+
+- [Abrir el cuaderno en Colab](https://colab.research.google.com/github/aresrc/machine_learning_prediccion_puntaje_SI_Grupo_5/blob/main/PAES_M1_Colab.ipynb)
+- [Descargar el ZIP con cuaderno y dos CSV](colab/PAES_Colab_descarga.zip)
+- [Descargar puntajes_2026.csv](colab/puntajes_2026.csv)
+- [Descargar socioeconomico_2026.csv](colab/socioeconomico_2026.csv)
+- [Instrucciones de ejecución y fuente de los datos](colab/LEEME.md)
+
+Ejecuta las celdas del cuaderno en orden. Sube ambos CSV en la celda 5 y entrena en la celda 6. Los archivos preparados corresponden a una nueva corrida de 244.676 puntajes válidos. La documentación siguiente conserva los resultados de la corrida inicial del proyecto.
+
+---
+
 # Predicción del puntaje PAES de Matemática 1
 
 **Sistemas de Información · Grupo 5**  
